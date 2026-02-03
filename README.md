@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Mahdy Hasan! 👋
 
-<!--
-**mahdyhasan/mahdyhasan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am the **Founder CEO** of [Augmex Technologies Limited](https://www.augmex.io), a strategic staff resource augmentation company based in Bangladesh. I specialize in connecting businesses with high-tier technical talent and building scalable software solutions.
 
-Here are some ideas to get you started:
+### 🔧 Technologies & Stack
+* **Languages & Frameworks:** Laravel, Next.js, Node.js
+* **Focus:** Artificial Intelligence tools, Business Automation, Go-to-Market Strategy
+* **Interests:** Viral Marketing, Custom Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+* Scaling **Augmex Technologies** to assist startups and SMEs in the UK, Europe, and Australia.
+* Developing AI-driven tools for business efficiency.
+* Building specialized content and tools for growth marketing.
+
+### 📫 Connect with Me
+* **Company:** [www.augmex.io](https://www.augmex.io)
+* **Location:** Dhaka, Bangladesh
